@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToDoApi", "ToDoApi\ToDoApi.csproj", "{27DA912A-A25C-4CC1-B610-8ADF9E3231D2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27DA912A-A25C-4CC1-B610-8ADF9E3231D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27DA912A-A25C-4CC1-B610-8ADF9E3231D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27DA912A-A25C-4CC1-B610-8ADF9E3231D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27DA912A-A25C-4CC1-B610-8ADF9E3231D2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4FB2F646-BD95-4901-B736-9410A28FBCD1}
+	EndGlobalSection
+EndGlobal
